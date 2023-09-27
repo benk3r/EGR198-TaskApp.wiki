@@ -1,20 +1,18 @@
-# Technologies
-
-## Tools
+# Tools
 * Visual Studio Code
 * Git
 
-## Front-End
+# Front-End
 * HTML
 * CSS
 * JavaScript
 * Bootstrap
 
-## Server Side
+# Server Side
 * Java
 * Heroku (**Tentative**)
 * Apollo
 
-## Database
+# Database
 * MongoDB
 * Undetermined host
